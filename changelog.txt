@@ -82,3 +82,20 @@ earlier prototype entries are reconstructed from git commit timestamps in utc
 2026-11-26T20:23:20Z | Update site copy and program inquiries to reflect development of Genvira’s own products; verify static, desktop, and mobile checks.
 2026-11-26T20:33:09Z | Highlight Genvira’s patented technology and restore promotion of its active melanoma research collaboration; verify the static build.
 2026-11-26T21:01:32Z | Remove retired site setup references and move local remnants into recovery storage; verify static output and documentation links.
+2026-11-27T21:27:39Z | Model the homepage bladder wall illustration in Blender using the Genvira palette. Export a transparent render and verify desktop and mobile mockups and the static build.
+2026-11-30T15:09:30Z | Tighten the Blender cutaway framing, restore the SVG palette, and label the vectors, immune cell cluster, and muscle invasion. Verify desktop and mobile mockups and the static build.
+2026-11-30T15:12:51Z | Use the 3D bladder wall cutaway in the homepage hero and verify the static build and desktop and mobile previews.
+2026-11-30T15:16:32Z | Give the homepage cutaway translucent holographic materials, luminous edges, and subtle scan lines. Verify desktop and mobile previews and the static build.
+2026-11-30T15:20:20Z | Distinguish the holographic bladder wall layers from the cyan viral vectors with gold, copper, and violet materials. Verify desktop and mobile previews and the static build.
+2026-11-30T16:29:08Z | Match the homepage cutaway callouts to Manrope and restore the full tertiary lymphoid structure label. Verify desktop and mobile previews and the static build.
+2026-11-30T16:40:11Z | Add independent viral vector magnification with eased hover and hold interactions. Verify pointer, keyboard, touch, reduced motion, desktop and mobile previews, and the static build.
+2026-11-30T16:47:37Z | Replace the GVB-2030 schematic with three matched Blender cutaways highlighting muscle invasion. Verify desktop and mobile previews and the static build.
+2026-11-30T16:54:33Z | Make the GVB-2030 cutaways selectable by mouse, touch, and keyboard. Verify exclusive disclosure, desktop and mobile previews, and the static build.
+2026-11-30T17:03:29Z | Ease the GVB-2030 stage card enlargement and detail text transitions. Verify desktop and mobile interaction, reduced motion, and the static build.
+2026-11-30T17:10:57Z | Describe tumour invasion in the GVB-2030 cutaways using anatomical terms. Verify the static build and refresh desktop and mobile previews.
+2026-11-30T17:21:51Z | Replace the GVB-2040 placeholder with an interactive Blender comparison of HLA peptide presentation. Verify both program comparisons and the static build.
+2026-11-30T17:30:38Z | Illustrate the tertiary lymphoid structure in the GVB-2030 pipeline rationale. Verify desktop and mobile previews and the static build.
+2026-11-30T17:33:04Z | Centralize artwork frame backgrounds and round the program and Pipeline illustration corners. Verify desktop and mobile previews and the static build.
+2026-11-30T17:37:59Z | Animate the three Platform graphics on step selection and add responsive enlargement controls. Verify mouse, touch, keyboard, reduced motion, and the static build.
+2026-11-30T17:40:24Z | Replace Platform graphic zoom buttons with individual hover highlights and eased enlargement. Verify all eight hover targets, step transitions, touch, reduced motion, and the static build.
+2026-11-30T17:43:38Z | Remove the Platform assay row hover outline while retaining eased enlargement. Verify all hover states and the static build.

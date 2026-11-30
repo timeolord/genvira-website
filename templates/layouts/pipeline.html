@@ -19,7 +19,21 @@
 </tbody>
 </table>
 </div>
-<div class="prose article-width">{{ blocks[2] | safe }}</div>
+<div class="pipeline-rationale">
+  <div class="prose">{{ blocks[2] | safe }}</div>
+  <figure class="artwork-frame tumor-context-figure pipeline-tls-figure">
+    <img src="{{ get_url(path=page.extra.tls_figure.image) }}" alt="{{ page.extra.tls_figure.alt }}" width="1150" height="800" loading="lazy">
+    <figcaption>
+      <ul class="comparison-legend" role="list" aria-label="Illustration colors">
+        {% for swatch in page.extra.tls_legend %}
+        <li class="comparison-swatch-{{ swatch.color }}">{{ swatch.part }}</li>
+        {% endfor %}
+      </ul>
+      <p>{{ page.extra.tls_figure.caption }}</p>
+    </figcaption>
+  </figure>
+</div>
+<div class="prose article-width">{{ blocks[3] | safe }}</div>
 </section>
-<section class="tinted-section"><div class="shell section">{% set copy = blocks[3] %}{% set label = page.extra.labels[1] %}{% set lead = false %}{% set link_class = "button button-outline" %}{% include "partials/split.html" %}</div></section>
-{% set references = blocks[4] %}{% include "partials/references.html" %}
+<section class="tinted-section"><div class="shell section">{% set copy = blocks[4] %}{% set label = page.extra.labels[1] %}{% set lead = false %}{% set link_class = "button button-outline" %}{% include "partials/split.html" %}</div></section>
+{% set references = blocks[5] %}{% include "partials/references.html" %}

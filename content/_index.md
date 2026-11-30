@@ -7,6 +7,11 @@ eyebrow = "OUR LEAD PROGRAM"
 layout = "home"
 labels = ["OUR LEAD PROGRAM · GVB-2030", "THERAPEUTICS FIRST", "OUR ENGINEERING PLATFORM", "BUILT IN OTTAWA"]
 facts = [{"label" = "LEAD CANDIDATE", "value" = "GVB-2030"}, {"label" = "THERAPEUTIC FOCUS", "value" = "Bladder cancer"}, {"label" = "DEVELOPMENT STAGE", "value" = "IND-enabling studies"}]
+hero_vectors = [
+  { label = "Foreground viral vector", image = "home-vector-front.webp", x = 220, y = 306, width = 240 },
+  { label = "Upper viral vector", image = "home-vector-upper.webp", x = 400, y = 112, width = 168 },
+  { label = "Right viral vector", image = "home-vector-right.webp", x = 604, y = 200, width = 132 },
+]
 +++
 
 # Engineering a new approach to **bladder cancer.**
@@ -19,7 +24,7 @@ We develop investigational cancer immunotherapies, starting with GVB-2030 for bl
 
 ---
 
-![Conceptual bladder-wall section showing an enlarged tumor invading the muscle layer, a tertiary lymphoid structure (TLS) inside the tumor, and viral vectors outside it](/assets/tumor-environment.svg)
+![3D cutaway of the bladder wall showing a pink tumor extending into violet muscle, a tertiary lymphoid structure (TLS) inside the tumor, and blue viral vectors outside it](/assets/home-cutaway.webp)
 
 ---
 

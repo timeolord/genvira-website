@@ -115,6 +115,8 @@ Copy [GVB-2040](content/programs/gvb-2040.md) to a new Markdown file in `content
 
 Keep the ten Markdown blocks in order, separated by `---`. They supply the overview, facts, context heading, figure, context details, development heading, development steps, rationale heading, rationale columns, and links. Use a unique `context_id` for the figure section. Set `placeholder_graphic = true` for a labeled placeholder or omit it when using a Markdown image. Set `current_step` to the zero-based index of the active development step and keep the step and column labels aligned with their headings.
 
+For an interactive comparison, set `comparison` with a label, caption, column count, and zero-based `initial` card index. In the figure block, give each card an `H3` heading, image, and caption. Match each card to an entry in `comparison_details` and define its color key in `comparison_legend`.
+
 Published program pages appear in the pipeline automatically. GVB-2020 and GVB-2010 are listed directly in [the pipeline Markdown](content/pipeline.md) while they have no dedicated pages.
 
 ### Publish a research update
@@ -160,11 +162,16 @@ Published articles appear automatically in Research & Updates, newest first. The
 ### Design and features
 
 The prototype includes twelve main pages and four initial research updates. Navigation, platform steps, research filtering, and search run in the browser. Contact uses bundled Leaflet with OpenStreetMap tiles and retains a Google Maps link without JavaScript. Navigation, biographies, publications, and platform descriptions remain readable without JavaScript.
+The graphic for each selected platform step fades and slides into place when motion is enabled. Individual elements enlarge on mouse hover. The vector, payload, and translation tiles also get a highlight.
 The homepage introduces the lead program and gives pharma teams, drug developers, government agencies, investors, and prospective hires links to relevant next steps. Page titles and section headings across the site animate on entry and respect the browser’s reduced motion preference.
 
 GVB-2040 has a dedicated program page describing its HLA personalization focus and preclinical stage. It is linked from the header, footer, and pipeline.
 
-The homepage and GVB-2030 page share [tumor-environment.svg](static/assets/tumor-environment.svg), a conceptual illustration showing a TLS within an enlarged tumor rather than study data. Research and content notes are in [docs/prototype.md](docs/prototype.md). Scientific status, publication links, and privacy copy need the team's review before public launch. The prototype retains `noindex` metadata and a robots exclusion.
+The homepage uses a [3D bladder-wall cutaway](static/assets/tumor-environment-3d.png) with an [editable Blender scene](artwork/tumor-environment.blend). Each viral vector magnifies on hover or while its button is held. The site composites `home-cutaway.webp` and three transparent vector crops. To refresh these assets, render the cutaway with the Viral vectors collection hidden, then render the vectors with the tissue and callouts hidden. Match the vector crop positions and widths in `hero_vectors` in [the homepage Markdown](content/_index.md) to the 1440 × 1080 render.
+
+The GVB-2030 page compares tumor depth in three conceptual bladder-wall cutaways. The [editable Blender project](artwork/gvb-2030-stages.blend) has a scene for each stage with matched camera framing. GVB-2040 uses a [two-scene Blender project](artwork/gvb-2040-hla.blend) to compare a bound and unbound peptide in illustrative HLA profiles. Research and content notes are in [docs/prototype.md](docs/prototype.md). Scientific status, publication links, and privacy copy need the team's review before public launch. The prototype retains `noindex` metadata and a robots exclusion.
+
+The Pipeline page illustrates a tertiary lymphoid structure alongside the published research behind the GVB-2030 rationale. The [TLS Blender project](artwork/pipeline-tls.blend) groups the B-cell follicle, T-cell zone, and tumour tissue in separate collections.
 
 ## Build and deployment
 

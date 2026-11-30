@@ -1,5 +1,35 @@
 <section class="section shell"><div class="program-overview"><div class="markdown-copy markdown-lead-after-heading"><span class="tag">{{ page.extra.labels[0] }}</span>{{ blocks[0] | safe }}</div><div class="fact-panel markdown-facts">{{ blocks[1] | replace(from="</strong>: ", to="</strong>") | safe }}</div></div></section>
-<section class="tinted-section" id="{{ page.extra.context_id }}"><div class="section shell"><p class="eyebrow">{{ page.extra.labels[1] }}</p><div class="section-heading">{{ blocks[2] | safe }}</div><div class="tumor-context-grid"><figure class="tumor-context-figure{% if page.extra.placeholder_graphic %} program-graphic-placeholder{% endif %}">{{ blocks[3] | regex_replace(pattern='<p>(.*?)</p>', rep='$1') | safe }}</figure><div class="tumor-context-copy markdown-definitions">{{ blocks[4] | safe }}</div></div></div></section>
+<section class="tinted-section" id="{{ page.extra.context_id }}"><div class="section shell"><p class="eyebrow">{{ page.extra.labels[1] }}</p><div class="section-heading">{{ blocks[2] | safe }}</div>
+{% if page.extra.comparison %}
+<figure class="artwork-frame artwork-frame--group program-comparison" data-columns="{{ page.extra.comparison.columns }}" aria-label="{{ page.extra.comparison.label }}">
+  <ul class="comparison-cards" role="list">
+    {% set cards = blocks[3] | trim | split(pat="<h3") %}
+    {% for card in cards[1:] %}
+    {% set card_html = "<h3" ~ card %}
+    {% set card_title = card_html | split(pat="</h3>") | first | striptags | trim %}
+    <li class="artwork-frame">
+      {{ card_html | safe }}
+      <details name="comparison-details-{{ page.extra.context_id }}"{% if loop.index0 == page.extra.comparison.initial %} open{% endif %}>
+        <summary aria-label="{{ card_title }} details">Details</summary>
+        <p>{{ page.extra.comparison_details[loop.index0] }}</p>
+      </details>
+    </li>
+    {% endfor %}
+  </ul>
+  <figcaption>
+    <ul class="comparison-legend" role="list" aria-label="Figure colors">
+      {% for swatch in page.extra.comparison_legend %}
+      <li class="comparison-swatch-{{ swatch.color }}">{{ swatch.part }}</li>
+      {% endfor %}
+    </ul>
+    <span>{{ page.extra.comparison.caption }}</span>
+  </figcaption>
+</figure>
+<div class="program-comparison-note">{{ blocks[4] | safe }}</div>
+{% else %}
+<div class="tumor-context-grid"><figure class="artwork-frame tumor-context-figure{% if page.extra.placeholder_graphic %} program-graphic-placeholder{% endif %}">{{ blocks[3] | regex_replace(pattern='<p>(.*?)</p>', rep='$1') | safe }}</figure><div class="tumor-context-copy markdown-definitions">{{ blocks[4] | safe }}</div></div>
+{% endif %}
+</div></section>
 <section class="tinted-section" id="development"><div class="shell section"><p class="eyebrow">{{ page.extra.labels[2] }}</p><div class="section-heading">{{ blocks[5] | safe }}</div><ol class="development-steps">
 {% set steps = blocks[6] | trim | split(pat="<h3") %}{% for step in steps[1:] %}<li{% if loop.index0 == page.extra.current_step %} class="current"{% endif %}><span>{{ page.extra.step_labels[loop.index0] }}</span>{{ ("<h3" ~ step) | safe }}</li>{% endfor %}
 </ol></div></section>

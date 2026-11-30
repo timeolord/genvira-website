@@ -6,6 +6,12 @@ template = "page.html"
 eyebrow = "PROGRAMS IN DEVELOPMENT"
 layout = "pipeline"
 labels = ["THERAPEUTIC PROGRAMS", "THE PLATFORM BEHIND THE PIPELINE"]
+tls_figure = { image = "assets/pipeline-tls.webp", alt = "A tertiary lymphoid structure within pink tumour tissue. A green B-cell follicle lies next to a cyan T-cell zone that curves around its edge.", caption = "Conceptual illustration of a tertiary lymphoid structure within tumour tissue." }
+tls_legend = [
+  { part = "B-cell follicle", color = "b-cell" },
+  { part = "T-cell zone", color = "t-cell" },
+  { part = "Tumour tissue", color = "tumor" },
+]
 +++
 
 ## Programs in development
@@ -30,6 +36,8 @@ GVB-2030 is designed to activate an antitumor immune response in bladder cancer.
 Tertiary lymphoid structures (TLS) are clusters of immune cells that can form in tumors. In muscle-invasive bladder cancer, higher mature TLS density was linked to better tumor response and longer event-free survival after checkpoint immunotherapy given before surgery.[^pipeline-1]
 
 In a separate Phase 1b study, TLS density increased in patients who responded to investigational oncolytic immunotherapy combined with nivolumab. These findings support Genvira’s focus on local immune activity in bladder tumors.[^pipeline-2]
+
+---
 
 ### Clinical precedent for immunotherapy
 

@@ -83,3 +83,11 @@ The dedicated Team page restores the full biographies and portraits from Genvira
 The shared illustration now expands the pink tumor around the entire TLS, placing its B-cell follicle and surrounding T-cell region inside the tumor. The tumor remains continuous with the component invading the muscle layer. Labels, cell arrangement, viral vectors, and bladder overview retain their existing positions. Image descriptions and the program explanation identify the TLS as being within the tumor.
 
 Browser geometry checks confirmed that every TLS circle, including its outer edge, lies within the tumor boundary. The homepage and GVB-2030 page were reviewed at desktop and mobile widths, and the [desktop](tumor-context-desktop.png) and [mobile](tumor-context-mobile.png) program previews were refreshed.
+
+## GVB-2030 staging comparison
+
+The program page now compares three matched Blender cutaways for stage 0, stage I, and stage II. A shared color key identifies the bladder wall layers. Stage II opens by default to highlight muscle invasion. Selecting a cutaway enlarges it, reveals its details, and closes the previous selection. The transitions respect reduced motion. The program previews above show the current comparison.
+
+## GVB-2040 HLA comparison
+
+Two Blender renders show the same tumour-derived peptide bound to one illustrative HLA molecule and unbound beside a second. The program page uses the same selectable comparison on [desktop](gvb-2040-hla-desktop.png) and [mobile](gvb-2040-hla-mobile.png).

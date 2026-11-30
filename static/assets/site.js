@@ -1,5 +1,22 @@
 document.documentElement.classList.add('js');
 
+document.querySelectorAll('.home-vector').forEach(vector => {
+    vector.disabled = false;
+    vector.removeAttribute('aria-hidden');
+    vector.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') vector.classList.add('is-hovered');
+    });
+    vector.addEventListener('pointerleave', () => vector.classList.remove('is-hovered'));
+    vector.addEventListener('pointerdown', event => {
+        if (event.pointerType === 'mouse') return;
+        vector.setPointerCapture(event.pointerId);
+        vector.classList.add('is-held');
+    });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => {
+        vector.addEventListener(type, () => vector.classList.remove('is-held'));
+    });
+});
+
 const menu_toggle = document.querySelector('.menu-toggle');
 const site_navigation = document.querySelector('#site-navigation');
 if (menu_toggle && site_navigation) {
@@ -27,10 +44,22 @@ const platform = document.querySelector('[data-platform]');
 if (platform) {
     const steps = [...platform.querySelectorAll('[data-step]')];
     const panels = [...platform.querySelectorAll('[data-panel]')];
+    let highlighted_part = null;
+    function highlight_part(part) {
+        if (part === highlighted_part) return;
+        highlighted_part?.classList.remove('is-hovered');
+        part?.classList.add('is-hovered');
+        highlighted_part = part;
+    }
     function choose_step(step) {
+        highlight_part(null);
         steps.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.step === step)));
         panels.forEach(panel => { panel.hidden = panel.dataset.panel !== step; });
     }
+    platform.addEventListener('pointerover', event => {
+        if (event.pointerType === 'mouse') highlight_part(event.target.closest('.platform-part'));
+    });
+    platform.addEventListener('pointerleave', () => highlight_part(null));
     steps.forEach((button, index) => {
         button.addEventListener('click', () => choose_step(button.dataset.step));
         button.addEventListener('keydown', event => {
