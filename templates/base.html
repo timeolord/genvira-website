@@ -8,6 +8,7 @@
     <title>{% if current_path == "/" %}{{ config.title }}{% elif page is defined %}{{ page.title }} | {{ config.title }}{% elif section is defined %}{{ section.title }} | {{ config.title }}{% else %}Page not found | {{ config.title }}{% endif %}</title>
     <meta name="description" content="{% if page is defined %}{{ page.description | default(value=config.description) }}{% elif section is defined %}{{ section.description | default(value=config.description) }}{% else %}{{ config.description }}{% endif %}">
     <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="{{ get_url(path="favicon.svg") }}">
     <link rel="stylesheet" href="{{ get_url(path="style.css") }}">
     <link rel="stylesheet" href="{{ get_url(path="markdown.css") }}">
     {% if current_path == "/contact/" %}<link rel="stylesheet" href="{{ get_url(path="assets/leaflet/leaflet.css") }}">{% endif %}
