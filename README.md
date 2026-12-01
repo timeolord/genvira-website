@@ -183,6 +183,8 @@ nix develop --command fish scripts/build-static.fish
 
 The output is `dist/genvira/`, ready for a static host. The build validates HTML links, anchors, CSS assets, deployment prefixes, bundled licenses, and the absence of server files or localhost references. `dist/` is generated output; edit source files instead.
 
+The build upgrades public HTTP deployment URLs to HTTPS, including URLs supplied by Pages metadata, so browsers can load styles and scripts securely. Local previews can still use HTTP. Validation rejects insecure site links in HTTPS builds.
+
 The prototype address remains <https://www.melkyway.ca/genvira-website/>. Pushing `main` builds and publishes through `.github/workflows/pages.yml`; pull requests build and validate without publishing. GitHub Pages must use GitHub Actions as its build source. The workflow uses Pages metadata for the deployment URL and the repository's built-in GitHub token.
 
 This repository inherits the domain from `timeolord.github.io`. Do not configure the personal domain as this repository's own custom domain or modify the personal website. Deployment belongs entirely to this repository.

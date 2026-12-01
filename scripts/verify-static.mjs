@@ -6,6 +6,7 @@ const root = resolve('dist/genvira');
 const config = await readFile('zola.toml', 'utf8');
 const base_url = new URL(process.argv[2] || config.match(/^base_url\s*=\s*"([^"]+)"/m)[1]);
 base_url.pathname = `${base_url.pathname.replace(/\/$/, '')}/`;
+assert(base_url.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(base_url.hostname), 'public builds require HTTPS');
 const files = await readdir(root, { recursive: true, withFileTypes: true });
 const documents = new Map();
 const decode_entities = value => value.replace(/&(?:amp|quot|apos|lt|gt|#\d+|#x[\da-f]+);/gi, entity => ({ '&amp;': '&', '&quot;': '"', '&apos;': "'", '&lt;': '<', '&gt;': '>' })[entity] || String.fromCodePoint(entity[2].toLowerCase() === 'x' ? parseInt(entity.slice(3, -1), 16) : Number(entity.slice(2, -1))));
@@ -27,6 +28,7 @@ for (const file of files.filter(file => file.isFile())) {
 
 async function check_url(value, source_url, source_path) {
     const url = new URL(decode_entities(value), source_url);
+    assert(!(base_url.protocol === 'https:' && url.protocol === 'http:' && url.hostname === base_url.hostname), `insecure site URL: ${url.href} in ${source_path}`);
     if (url.origin !== base_url.origin || !['http:', 'https:'].includes(url.protocol)) return;
     assert(url.pathname.startsWith(base_url.pathname), `wrong deployment path: ${url.href} in ${source_path}`);
     let target = resolve(root, decodeURIComponent(url.pathname.slice(base_url.pathname.length)));

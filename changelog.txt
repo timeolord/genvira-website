@@ -100,3 +100,4 @@ earlier prototype entries are reconstructed from git commit timestamps in utc
 2026-11-30T17:40:24Z | Replace Platform graphic zoom buttons with individual hover highlights and eased enlargement. Verify all eight hover targets, step transitions, touch, reduced motion, and the static build.
 2026-11-30T17:43:38Z | Remove the Platform assay row hover outline while retaining eased enlargement. Verify all hover states and the static build.
 2026-11-30T20:51:00Z | Add the live Genvira favicon to the shared site template. Verify the static build and desktop and mobile Chromium loading.
+2026-12-01T15:02:19Z | Upgrade public deployment URLs to HTTPS to prevent blocked stylesheets; production build and static validation passed with HTTP Pages input.
