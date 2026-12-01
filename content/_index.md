@@ -32,7 +32,7 @@ We develop investigational cancer immunotherapies, starting with GVB-2030 for bl
 
 Bladder cancer is where we’re putting our approach to work.
 
-Our lead program is an engineered vaccinia virus being developed for bladder cancer. It is designed to deliver an immune-activating payload to the tumor environment.
+Our lead program is an engineered vaccinia virus being developed for bladder cancer. It is designed to deliver an immune-activating payload to the tumor environment. First patient dosing is targeted for Q1 2027.
 
 Behind it is a broader development platform that brings vector design, characterization, and manufacturing considerations together.
 

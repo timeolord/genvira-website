@@ -21,19 +21,19 @@ Tell us which program or development milestone you’d like to discuss.
 
 ### GVB-2030
 
-Learn about our investigational immunotherapy for bladder cancer and its IND-enabling studies.
+Our investigational bladder cancer immunotherapy is in IND-enabling studies, with first patient dosing targeted for Q1 2027.
 
 [Explore GVB-2030 ↗](@/programs/gvb-2030.md)
 
 ### GVB-2040
 
-Learn about our preclinical personalized cancer vaccine program and its focus on the patient’s HLA profile.
+Explore our preclinical multi-antigen viral-vector cancer vaccine for solid tumors, supported by mouse safety and efficacy research. First-in-human studies are targeted for H2 2027.
 
 [Explore GVB-2040 ↗](@/programs/gvb-2040.md)
 
 ### Investors
 
-Connect with the team about Genvira’s therapeutic focus and development priorities.
+Discuss Genvira’s development priorities and planned clinical milestones, including the Q1 2027 first patient dosing target for GVB-2030.
 
 [Start an investor conversation ↗](mailto:info@genvira.com?subject=Investment%20inquiry)
 

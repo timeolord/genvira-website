@@ -47,7 +47,7 @@ In the Phase 3 KEYNOTE-045 trial, patients with advanced urothelial cancer that 
 
 ## Clinical development progress
 
-Future clinical studies will evaluate GVB-2030’s safety and potential benefit in patients.
+GVB-2030 first patient dosing is targeted for Q1 2027. GVB-2040 first-in-human studies are targeted for H2 2027.
 
 ---
 
